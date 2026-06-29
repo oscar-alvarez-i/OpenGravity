@@ -23,6 +23,6 @@ async-trait = "0.1"
 libc = "0.2"
 
 [dev-dependencies]
-mockall = "0.14"
+mockall = "0.15"
 wiremock = "0.6"
 serial_test = "3.4.0"
